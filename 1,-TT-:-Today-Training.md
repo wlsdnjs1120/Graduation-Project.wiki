@@ -5,9 +5,13 @@ Our App proposal Video
 
 https://www.youtube.com/watch?v=XWfEwWHv1vE
 
+***
+
 ### Object
 
 ![](https://t1.daumcdn.net/cafeattach/1YuLa/f3b9b33b4fe1fc712464370525db6bc2ac64a908)
+
+***
 
 ### Background
 

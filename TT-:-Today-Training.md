@@ -2,4 +2,4 @@
 
 Welcome to the TT
 Our App proposal Video 
-![](https://www.youtube.com/watch?v=XWfEwWHv1vE)
+https://www.youtube.com/watch?v=XWfEwWHv1vE

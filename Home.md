@@ -4,7 +4,7 @@ Gachon University Software Engineering
 
 Graduation Project by 이진원, 노준영, 이하영, 이예지
 
-Our App Final Presentation Video 
+Our App Final Presentation Video :
 
 https://www.youtube.com/watch?v=XWfEwWHv1vE
 ***
